@@ -1,0 +1,41 @@
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\bin\Debug\Jogo Da Forca.exe.config
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\bin\Debug\Jogo Da Forca.exe.manifest
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\bin\Debug\Jogo Da Forca.application
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\bin\Debug\Jogo Da Forca.exe
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\bin\Debug\Jogo Da Forca.pdb
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo_Da_Forca.About.resources
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo_Da_Forca.Cadastrar_Palavras.resources
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo_Da_Forca.CadastroTemas.resources
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo_Da_Forca.EscolhaTema.resources
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo_Da_Forca.Jogo.resources
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo_Da_Forca.Menu_Principal.resources
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo_Da_Forca.Recordes.resources
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo_Da_Forca.SplashScreen.resources
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo_Da_Forca.Properties.Resources.resources
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo Da Forca.csproj.GenerateResource.Cache
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo Da Forca.exe.manifest
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo Da Forca.application
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo Da Forca.exe
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo Da Forca.pdb
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo Da Forca.csprojResolveAssemblyReference.cache
+E:\Jogo Da Forca\Jogo Da Forca\bin\Debug\Jogo Da Forca.exe.config
+E:\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo Da Forca.exe
+E:\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo Da Forca.pdb
+E:\Jogo Da Forca\Jogo Da Forca\bin\Debug\Jogo Da Forca.exe.manifest
+E:\Jogo Da Forca\Jogo Da Forca\bin\Debug\Jogo Da Forca.application
+E:\Jogo Da Forca\Jogo Da Forca\bin\Debug\Jogo Da Forca.exe
+E:\Jogo Da Forca\Jogo Da Forca\bin\Debug\Jogo Da Forca.pdb
+E:\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo Da Forca.csprojResolveAssemblyReference.cache
+E:\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo_Da_Forca.About.resources
+E:\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo_Da_Forca.Cadastrar_Palavras.resources
+E:\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo_Da_Forca.CadastroTemas.resources
+E:\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo_Da_Forca.EscolhaTema.resources
+E:\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo_Da_Forca.Jogo.resources
+E:\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo_Da_Forca.Menu_Principal.resources
+E:\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo_Da_Forca.Recordes.resources
+E:\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo_Da_Forca.SplashScreen.resources
+E:\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo_Da_Forca.Properties.Resources.resources
+E:\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo Da Forca.csproj.GenerateResource.Cache
+E:\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo Da Forca.exe.manifest
+E:\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo Da Forca.application
+E:\Jogo Da Forca\Jogo Da Forca\obj\Debug\Jogo_Da_Forca.RegistraRecorde.resources
